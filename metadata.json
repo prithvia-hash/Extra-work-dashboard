@@ -1,0 +1,8 @@
+{
+  "name": "Remix Extra Work \u0026 Customization Dashboard",
+  "description": "Customer customization and extra work receivables dashboard across projects, work categories, and collections ageing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
